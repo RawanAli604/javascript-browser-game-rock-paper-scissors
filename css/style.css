@@ -1,0 +1,51 @@
+html, body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+header {
+  font-size: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#result-display {
+  min-height: 20px;
+}
+
+button {
+  margin: 10px;
+  font-size: 40px;
+  background-color: transparent;
+  border: 1px solid rgba(0,0,0,.1);
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+button:hover {
+  border: 1px solid rgba(0,0,0,0.5);
+  cursor: pointer;
+}
+
+#resetButton {
+    font-size: 15px;
+    color: white;
+    background-color: gray;
+    border-radius: 10%;
+}
+
+.rules{
+    font-size: 20px;
+    padding-top: 140px;
+}
+
+span{
+    font-weight: bold;
+    color: red;
+}
